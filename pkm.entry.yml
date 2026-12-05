@@ -1,0 +1,12 @@
+# 知识资产声明 —— pluginplayer 仓（S4 批量起草 2026-12-06；role/资产为机器草稿，待核）
+schema: pkm/entry/v0
+repo: pluginplayer
+role: 用 `potplayer-master`（其实是 [itisyang/playerdemo](https://githu
+owner: SIWPAN
+assets:
+  - path: docs/*.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
